@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f0f0;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    section {
+      padding: 20px;
+      text-align: center;
+    }
+    section img {
+      width: 200px;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+    button {
+      padding: 10px 20px;
+      background: #333;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #555;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Website</h1>
+    <p>This is my first website using HTML & CSS</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! My name is Shivankar. This is a simple website I created while learning coding.</p>
+    
+    <!-- 👇 Photo -->
+    <img src="https://via.placeholder.com/200" alt="My Photo">
+    
+    <!-- 👇 Button -->
+    <br>
+    <button onclick="alert('Thank you for visiting my website!')">Click Me</button>
+  </section>
+
+  <footer>
+    <p>© 2025 My First Website | All rights reserved</p>
+  </footer>
+</body>
+</html>
